@@ -8,6 +8,9 @@ import Navbar from './components/navbar';
 import Extra from './pages/Extra';
 import Academics from './pages/Academics';
 import Work from './pages/Work'
+import Research  from './pages/Research';
+import Robiwork from './pages/Robiwork';
+import BanglalinkWork from './pages/BanglalinkWork';
 
 function App() {
   return (
@@ -21,6 +24,9 @@ function App() {
         <Route path="/academics" element={<Academics />} />
         <Route path="/work" element={<Work/>} />
         <Route path="/extra" element={<Extra />} />
+        <Route path="/research" element={<Research/>} />
+        <Route path="/robi" element={<Robiwork/>} />
+        <Route path="/banglalink" element={<BanglalinkWork/>} />
       </Routes>
     </Router>
   );
