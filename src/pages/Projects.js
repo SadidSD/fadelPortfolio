@@ -9,7 +9,7 @@ import fallDetector from "../pictures/fallDetector.png";
 import health from "../pictures/health.png";
 import heartbeat from "../pictures/heartbeat.png";
 import motorBike from "../pictures/motorBike.png";
-
+import spiderRobot from "../pictures/spiderRobot.png"
 import "swiper/css";
 import "swiper/css/effect-coverflow";
 import "swiper/css/pagination";
@@ -26,6 +26,7 @@ function Projects() {
     { id: 5, title: "BLDC Motor Controller", description: "Driver for BLDC motors enabling smooth commutation, speed/torque control, and reverse operation. Designed for reliable, efficient applications.", image: bdlc, link: "https://github.com/HimadriPanthadas/BLDC_motor_driver" },
     { id: 6, title: "Classification of Heartbeat from ECG Data", description: "Machine learning program analyzing ECG signals to detect arrhythmias. Tested KNN & SVM; final solution uses KNN for heartbeat classification.", image: heartbeat, link: "https://drive.google.com/file/d/1UPw7_GNcjfnzqLJ2dQK81eFjBYf3XOfw/view" },
     { id: 7, title: "Smart Home Delivery Box", description: "IoT-enabled secure parcel system using ESP32, OTP-based authentication, Telegram API, load sensors, and smart lock. Provides real-time alerts and scalability for logistics.", image: delivery, link: "https://drive.google.com/file/d/1saK8dmbEtRn78EHM_ot5jk5EY6bHMbVJ/view" },
+    { id: 8, title: "Spider Robot", description: "Built a multi-legged robot mimicking spider locomotion using Arduino Nano, ESP32-CAM, and servo motors; capable of remote control, surveillance, and adaptable navigation across complex terrains.", image: spiderRobot, link: "https://docs.google.com/presentation/d/14CdEPratZnWYICELPlaeRAjDPfBcrD3f/edit?usp=sharing&ouid=109082213126500722372&rtpof=true&sd=true" },
   ];
 
   return (

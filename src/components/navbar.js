@@ -11,7 +11,7 @@ function Navbar() {
     <>
       {/* Desktop Navbar */}
       <div
-        className="z-20 fixed top-4 left-0 right-0 hidden md:flex h-14 md:h-16 lg:h-14 mx-4 md:mx-24 lg:mx-56 rounded-full items-center justify-center gap-5 md:gap-14 lg:gap-15"
+        className="z-20 fixed top-4 left-0 right-0 hidden md:flex h-14 md:h-16 lg:h-14 mx-4 md:mx-24 lg:mx-40 rounded-full items-center justify-center gap-5 md:gap-14 lg:gap-15"
         style={{ backgroundColor: "#2D232E" }}
       >
         <Link
@@ -22,11 +22,11 @@ function Navbar() {
           Home
         </Link>
         <Link
-          to="/projects"
+          to="/academics"
           className="font-montserrat hover:opacity-80 transition text-sm md:text-lg lg:text-xl"
           style={{ color: "#F1F0EA" }}
         >
-          Projects
+          Academics
         </Link>
         <Link
           to="/research"
@@ -36,12 +36,14 @@ function Navbar() {
           Research
         </Link>
         <Link
-          to="/academics"
+          to="/projects"
           className="font-montserrat hover:opacity-80 transition text-sm md:text-lg lg:text-xl"
           style={{ color: "#F1F0EA" }}
         >
-          Academics
+          Projects
         </Link>
+        
+        
         <Link
           to="/work"
           className="font-montserrat hover:opacity-80 transition text-sm md:text-lg lg:text-xl"
@@ -82,15 +84,17 @@ function Navbar() {
             <Link to="/" onClick={toggleMenu} className="hover:opacity-80">
               Home
             </Link>
-            <Link to="/projects" onClick={toggleMenu} className="hover:opacity-80">
-              Projects
-            </Link>
-            <Link to="/research" onClick={toggleMenu} className="hover:opacity-80">
-              Research
-            </Link>
             <Link to="/academics" onClick={toggleMenu} className="hover:opacity-80">
               Academics
             </Link>
+              <Link to="/research" onClick={toggleMenu} className="hover:opacity-80">
+              Research
+            </Link>
+            <Link to="/projects" onClick={toggleMenu} className="hover:opacity-80">
+              Projects
+            </Link>
+          
+            
             <Link to="/work" onClick={toggleMenu} className="hover:opacity-80">
               Work Experience
             </Link>

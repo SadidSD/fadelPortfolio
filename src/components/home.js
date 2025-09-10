@@ -18,13 +18,12 @@ function Home() {
       </div>
 
       {/* Left side */}
-      <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-6 text-center lg:text-left">
+      <div className="order-2 lg:order-1 flex flex-col items-center lg:items-start gap-6 text-center lg:text-left w-6/12">
         <p className="text-4xl md:text-5xl lg:text-6xl font-montserrat text-themeColor">
-          Fadel Faruk Amio
+          Fadel Faruk 
         </p>
         <p className="text-lg md:text-xl lg:text-2xl font-roboto text-themeColor">
-          Electrical & Electronics Engineer <br />
-          Exploring energy, electronics & emerging tech
+        An Electrical and Electronic Engineering graduate from Bangladesh University of Engineering and Technology (BUET). Currently I am working for Robi Axiata PLC., second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: 'Driven to excel, diligent in effort, adaptable to every challenge.'
         </p>
 
         {/* Buttons */}

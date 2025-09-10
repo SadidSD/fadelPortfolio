@@ -14,8 +14,12 @@ function AcademicBox() {
             className="w-16 h-16 md:w-20 md:h-20 object-contain"
           />
           <div className="flex-1">
-            <p className="text-sm md:text-base text-gray-600 font-poppins">7-10-2020</p>
-            <h3 className="text-xl md:text-2xl font-bold font-montserrat">BUET</h3>
+            <p className="text-sm md:text-base text-gray-600 font-poppins">
+              7-10-2020
+            </p>
+            <h3 className="text-xl md:text-2xl font-bold font-montserrat">
+            Bangladesh University of Engineering and Technology
+            </h3>
             <p className="text-base md:text-lg text-gray-700 font-poppins">
               Electrical and Electronic Engineering
             </p>
@@ -26,7 +30,7 @@ function AcademicBox() {
               Total Credit Hours: 157.5
             </p>
           </div>
-          <div className="hidden md:flex items-center justify-center mr-5">
+          <div className="hidden md:flex h-16 mt-10 mr-5">
             <button
               onClick={() => (window.location.href = '/projects')}
               className="px-6 py-3 rounded-full bg-transparent border-2 border-black text-black hover:bg-black hover:text-white transition-colors duration-200 font-poppins font-medium"
@@ -64,6 +68,26 @@ function AcademicBox() {
               Data Studio
             </li>
           </ul>
+
+          {/* Key Courses Taken */}
+          <h3 className="text-lg md:text-xl font-semibold mt-6 mb-4 font-montserrat">
+            Key Courses Taken:
+          </h3>
+          <ul className="list-disc list-inside text-base md:text-lg text-gray-700 space-y-1 font-poppins">
+            <li>Processing and Fabrication Technology</li>
+            <li>Microprocessor and Embedded System</li>
+            <li>Optical Communication</li>
+            <li>Digital Electronics</li>
+            <li>Electrical Properties of Materials</li>
+            <li>Solid State Device</li>
+            <li>Power Electronics</li>
+            <li>Control System I</li>
+            <li>Digital Signal Processing I</li>
+            <li>Engineering Electromagnetics</li>
+            <li>Microwave Engineering</li>
+            <li>Robotics and Automation</li>
+            <li>Continuous Signals and Linear Systems</li>
+          </ul>
         </div>
       </div>
 
@@ -84,10 +108,13 @@ function AcademicBox2() {
             className="w-16 h-16 md:w-20 md:h-20 object-contain"
           />
           <div>
+            <p className="text-sm md:text-base text-gray-600 font-poppins">
+              2012 - 2018
+            </p>
             <h3 className="text-xl md:text-2xl font-bold font-montserrat">
               Rangpur Cadet College
             </h3>
-            <p className="text-sm md:text-base text-gray-600 font-poppins">2012 - 2018</p>
+            
             <p className="text-base md:text-lg text-gray-700 font-poppins">
               Higher Secondary Certificate
             </p>
