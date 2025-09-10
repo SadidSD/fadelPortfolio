@@ -11,7 +11,7 @@ function Navbar() {
     <>
       {/* Desktop Navbar */}
       <div
-        className="z-20 fixed top-4 left-0 right-0 hidden md:flex h-14 md:h-16 lg:h-14 mx-4 md:mx-24 lg:mx-40 rounded-full items-center justify-center gap-5 md:gap-14 lg:gap-15"
+        className="z-20 fixed top-4 left-0 right-0 hidden md:flex h-14 md:h-16 lg:h-14 mx-4 md:mx-24 lg:mx-40 rounded-full items-center justify-center gap-5 md:gap-14 lg:gap-10"
         style={{ backgroundColor: "#2D232E" }}
       >
         <Link

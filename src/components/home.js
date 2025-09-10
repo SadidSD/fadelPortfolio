@@ -56,7 +56,7 @@ function Home() {
         <motion.img
           src={fadel}
           alt="fadel"
-          className="w-48 sm:w-60 md:w-80 lg:w-500px rounded-full border-2 border-themeColor object-cover"
+          className="w-48 sm:w-60 md:w-80 lg:w-400px rounded-full border-2 border-themeColor object-cover"
           whileHover={{ scale: 1.05 }}
           transition={{ type: "spring", stiffness: 300 }}
         />
@@ -68,13 +68,13 @@ function Home() {
         variants={containerVariants}
       >
         <motion.p 
-          className="text-4xl md:text-5xl lg:text-6xl font-montserrat text-themeColor"
+          className="text-3xl md:text-5xl lg:text-5xl font-montserrat text-themeColor"
           variants={itemVariants}
         >
           Fadel Faruk 
         </motion.p>
         <motion.p 
-          className="text-lg md:text-xl lg:text-2xl font-roboto text-themeColor"
+          className="text-lg md:text-xl lg:text-xl font-roboto text-themeColor"
           variants={itemVariants}
         >
           An Electrical and Electronic Engineering graduate from Bangladesh University of Engineering and Technology (BUET). Currently I am working for Robi Axiata PLC., second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: 'Driven to excel, diligent in effort, adaptable to every challenge.'
