@@ -114,7 +114,7 @@ function Home() {
             variants={itemVariants}
           >
             <span className="text-2xl md:text-3xl lg:text-4xl font-bold block mb-4">Hi!</span>
-            I’m <strong>Md. Fadel Faruk</strong>, an Electrical and Electronic Engineering graduate from <strong>Bangladesh University of Engineering and Technology (BUET)</strong>. Currently I am working for <strong>Robi Axiata PLC.</strong>, the second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: <strong>'Driven to excel, diligent in effort, adaptable to every challenge.'</strong>
+            This is <strong>Md. Fadel Faruk</strong>, an Electrical and Electronic Engineering graduate from <strong>Bangladesh University of Engineering and Technology (BUET)</strong>. Currently I am working for <strong>Robi Axiata PLC.</strong>, the second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: <strong>'Driven to excel, diligent in effort, adaptable to every challenge.'</strong>
           </motion.p>
 
           {/* Buttons */}
