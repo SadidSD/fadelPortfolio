@@ -71,13 +71,15 @@ function Home() {
           className="text-3xl md:text-5xl lg:text-5xl font-montserrat text-themeColor"
           variants={itemVariants}
         >
-          Fadel Faruk 
+          Md. Fadel Faruk 
         </motion.p>
         <motion.p 
-          className="text-lg md:text-xl lg:text-xl font-roboto text-themeColor"
+          className="text-lg md:text-xl lg:text-xl font-roboto text-themeColor whitespace-pre-line"
           variants={itemVariants}
         >
-          An Electrical and Electronic Engineering graduate from Bangladesh University of Engineering and Technology (BUET). Currently I am working for Robi Axiata PLC., second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: 'Driven to excel, diligent in effort, adaptable to every challenge.'
+{`Hi!
+Welcome to my corner of the web!
+I’m Md. Fadel Faruk, an Electrical and Electronic Engineering graduate from Bangladesh University of Engineering and Technology (BUET). Currently I am working for Robi Axiata PLC., second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: 'Driven to excel, diligent in effort, adaptable to every challenge.'`}
         </motion.p>
 
         {/* Buttons */}

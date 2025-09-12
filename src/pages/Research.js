@@ -17,7 +17,7 @@ function Research() {
         {/* Text Section */}
         <div>
           <h2
-            className="text-xl md:text-2xl font-semibold mb-4"
+            className="text-xl md:text-2xl font-semibold mb-4 italic"
             style={{ fontFamily: "Montserrat, sans-serif", color: "#2D232E" }}
           >
             Undergraduate Thesis: Design and Performance Analysis of Elliptical Nanorod Array Plasmonic Biosensor
@@ -39,6 +39,16 @@ function Research() {
             <li><strong>Experiments Tried:</strong> Explored different dielectric thicknesses, tested central rod variations (ultimately discarded for negligible effect), and compared circular vs. elliptical nanorod arrays.</li>
             <li><strong>Impact:</strong> Validated the potential of optimized MIM plasmonic structures for next-generation biosensors, particularly in medical diagnostics and environmental monitoring.</li>
           </ul>
+
+          {/* Button placed at the end */}
+          <a
+            href="https://docs.google.com/presentation/d/11_8cqJYn8cDRZRL3HaJYhNfACrc1NcX9/edit?usp=drivesdk&ouid=109082213126500722372&rtpof=true&sd=true"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-6 px-6 py-3 rounded-full border-2 border-themeColor text-themeColor font-montserrat text-lg transition duration-300 hover:bg-themeColor hover:text-white shadow-md"
+          >
+            View Presentation
+          </a>
         </div>
 
         {/* Image Section */}
