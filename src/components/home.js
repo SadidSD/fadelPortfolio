@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import fadel from '../pictures/fadelpic.jpg';
+import fadel from '../pictures/fadelpic.png';
 import facebook from '../pictures/facebook.png';
 import email from '../pictures/email.png';
 import linkedin from '../pictures/linkedin.png';
@@ -98,6 +98,7 @@ function Home() {
             src={fadel}
             alt="fadel"
             className="w-40 sm:w-52 md:w-72 lg:w-400px aspect-square rounded-full border-4 border-themeColor object-cover shadow-lg"
+            style={{backgroundColor:"#534B52"}}
             whileHover={{ scale: 1.05 }}
             transition={{ type: 'spring', stiffness: 300 }}
           />
@@ -110,10 +111,13 @@ function Home() {
         >
           {/* Intro text */}
           <motion.p
-            className="text-base sm:text-lg md:text-lg lg:text-lg font-poppins text-themeColor whitespace-pre-line leading-relaxed"
+            className="text-base sm:text-sm md:text-md lg:text-lg font-poppins text-themeColor whitespace-pre-line leading-relaxed"
             variants={itemVariants}
           >
-            <span className="text-2xl md:text-3xl lg:text-4xl font-bold block mb-4">Hi!</span>
+            <span className="text-2xl md:text-3xl lg:text-4xl font-bold block mb-2">Hi!</span>
+            <span className="text-lg md:text-xl lg:text-2xl font-semibold block mb-4 text-gray-600 italic">
+              Welcome to my corner of the web!
+            </span>
             This is <strong>Md. Fadel Faruk</strong>, an Electrical and Electronic Engineering graduate from <strong>Bangladesh University of Engineering and Technology (BUET)</strong>. Currently I am working for <strong>Robi Axiata PLC.</strong>, the second largest mobile operator in the country. With a strong foundation in technology and industry experience, I constantly strive to grow both personally and professionally, guided by a simple mantra: <strong>'Driven to excel, diligent in effort, adaptable to every challenge.'</strong>
           </motion.p>
 
